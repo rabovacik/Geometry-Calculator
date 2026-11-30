@@ -74,7 +74,3 @@ This is a beginner Python project created to practise programming, mathematical 
 ## Author
 
 Created as a personal learning project.
-
-## License
-
-This project is available for learning and educational purposes.
