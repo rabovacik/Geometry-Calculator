@@ -53,19 +53,19 @@ The calculator supports four types of calculations:
 3. Run one of the Python files:
 
 ```bash
-python calculator_en.py
+Geometry-Calculator_EN.py
 ```
 
 For the Slovak version:
 
 ```bash
-python kalkulacka_sk.py
+Geometry-Calculator_SK.py
 ```
 
 ## Versions
 
-- `calculator_en.py` – English version
-- `kalkulacka_sk.py` – Slovak version
+- `Geometry-Calculator_EN.py` – English version
+- `Geometry-Calculator_SK.py` – Slovak version
 
 ## About the Project
 
